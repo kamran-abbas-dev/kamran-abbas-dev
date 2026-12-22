@@ -17,14 +17,11 @@ I enjoy learning new technologies, building projects, and improving my programmi
 - 📝 Built a Notes Tracking App using HTML, CSS and JavaScript
 - 🎯 My goal is to become a professional Web Developer
 
-### 💻 Tech Stack
+### 💻 Languages & Technologies
 
-- HTML5
-- CSS3
-- Bootstrap
-- JavaScript
-- Git
-- GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,git,github,vscode" />
+</p>
 
 ### 📂 My Projects
 
