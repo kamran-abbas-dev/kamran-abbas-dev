@@ -36,6 +36,22 @@ A notes management application with features like:
 
 Built using HTML, CSS and JavaScript.
 
+### OLX Clone Website
+
+An OLX-inspired classified ads website developed as part of my Saylani Mass IT Training assignment.
+
+**Features:**
+- OLX-inspired user interface
+- Product categories
+- Product images
+- Responsive layout
+
+**Technologies:** HTML5, CSS3, Bootstrap
+
+**Live Demo:** [View OLX Clone](https://kamran-abbas-dev.github.io/my-olx-clone/olx/)
+
+**GitHub Repository:** [my-olx-clone](https://github.com/kamran-abbas-dev/my-olx-clone)
+
 ### 📚 Currently Learning
 
 - JavaScript
