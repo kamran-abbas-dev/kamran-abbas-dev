@@ -82,3 +82,23 @@ Built using HTML, CSS and JavaScript.
     alt="GitHub Streak"
   />
 </p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/kamran-abbas1-975262394/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="https://kamran-123.netlify.app" target="_blank">
+<img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=netlify" />
+</a>
+
+<a href="https://github.com/kamran-abbas-dev" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+
+</p>
