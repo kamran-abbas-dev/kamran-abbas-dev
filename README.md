@@ -71,3 +71,14 @@ Built using HTML, CSS and JavaScript.
     alt="Top Languages"
   />
 </p>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=kamran-abbas-dev&theme=tokyonight"
+    alt="GitHub Streak"
+  />
+</p>
