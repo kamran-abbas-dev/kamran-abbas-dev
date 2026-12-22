@@ -53,3 +53,21 @@ Built using HTML, CSS and JavaScript.
 ---
 
 ⭐ Thanks for visiting my GitHub profile!
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=kamran-abbas-dev&show_icons=true&theme=tokyonight"
+    alt="Kamran's GitHub Stats"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamran-abbas-dev&layout=compact&theme=tokyonight"
+    alt="Top Languages"
+  />
+</p>
